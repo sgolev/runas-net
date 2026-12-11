@@ -1,0 +1,10 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+BreakBeforeBraces: Linux
+PointerAlignment: Right
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+AlignConsecutiveDeclarations: false
+BreakBeforeBinaryOperators: NonAssignment
+SortIncludes: Never  # <windows.h> must come before the other Windows SDK headers
